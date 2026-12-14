@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>도정인 portfolio</title>
+  <meta name="description" content="콘텐츠 디자이너 · 콘텐츠 마케터 도정인의 포트폴리오">
 
   <!-- 파비콘 -->
   <link rel="icon" type="image/png" sizes="32x32" href="./img/Vector3.png">
@@ -13,16 +14,12 @@
   <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
   <!-- Libraries CSS Files -->
-  <link href="lib/nivo-slider/css/nivo-slider.css" rel="stylesheet">
-  <link href="lib/owlcarousel/owl.carousel.css" rel="stylesheet">
-  <link href="lib/owlcarousel/owl.transitions.css" rel="stylesheet">
   <link href="lib/fontawesome-free-6.4.2-web/css/all.min.css" rel="stylesheet">
-  <!-- <link href="lib/font-awesome/css/font-awesome.min.css" rel="stylesheet"> -->
   <link href="lib/animate/animate.min.css" rel="stylesheet">
-  <link href="lib/venobox/venobox.css" rel="stylesheet">
 
-  <!-- Nivo Slider Theme -->
-  <link href="css/nivo-slider-theme.css" rel="stylesheet">
+  <!-- Fonts -->
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/moderniz" rel="stylesheet">
 
   <!-- Main Stylesheet File -->
   <link href="css/style.css" rel="stylesheet">
@@ -30,22 +27,18 @@
   <!-- Responsive Stylesheet File -->
   <link href="css/responsive.css" rel="stylesheet">
 
-  <link href="https://fonts.cdnfonts.com/css/moderniz" rel="stylesheet">
-  <script src="https://code.jquery.com/jquery-2.2.4.min.js"
-    integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
   <!-- aos -->
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
-
+  <script src="https://code.jquery.com/jquery-2.2.4.min.js"
+    integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
 </head>
 
-
-
 <body>
-  <div id="header"><!--header_s-->
+  <!-- ===================== HEADER ===================== -->
+  <div id="header">
     <div class="bg">
-      <video muted autoplay loop>
-        <source src="./img/sss.mp4" type="video/mp4">
+      <video muted autoplay loop playsinline poster="./img/sss.jpg">
+        <source src="./sss3.mp4" type="video/mp4">
       </video>
       <div class="gnb_line">
         <div class="gnb_li">
@@ -53,9 +46,11 @@
             <nav>
               <ul>
                 <li><a class="pagescroll" href="#about_wrap">ABOUT</a></li>
-                <li><a class="pagescroll" href="#PROJECTS_wrap">PROJECTS</a></li>
-                <li><a class="pagescroll" href="#ARTWORK_wrap">CONTENT & VIDEO</a></li>
-                <li><a class="pagescroll" href="#WEB_wrap">WEB</a></li>
+                <li><a class="pagescroll" href="#CONTENT_wrap">CONTENT</a></li>
+                <li><a class="pagescroll" href="#VIDEO_wrap">VIDEO</a></li>
+                <li><a class="pagescroll" href="#BRAND_wrap">BRAND</a></li>
+                <li><a class="pagescroll" href="#print_wrap">PRINT</a></li>
+                <li><a class="pagescroll" href="#WEB_wrap">WEB &amp; AI</a></li>
                 <li><a class="pagescroll" href="#myroad">MY ROAD</a></li>
                 <li><a class="pagescroll" href="#skill_wrap">SKILL</a></li>
                 <li><a class="pagescroll" href="#CONTACT">CONTACT</a></li>
@@ -66,69 +61,197 @@
         </div>
       </div>
     </div>
-  </div><!--header_e-->
-  <div id="about_wrap"><!--about_wrap_s-->
+  </div>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about_wrap">
     <div class="about_img">
-      <img src="./img/Vector4.png" width="70px" height="70px" alt="vector">
+      <img src="./img/Vector4.png" width="70" height="70" alt="">
     </div>
     <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
       <h3>ABOUT</h3>
     </div>
-    <div data-aos="fade-right" data-aos-offset="500" data-aos-easing="ease-in-sine">
+    <div data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
       <div class="about">
-        <img src="./img/img1.jpg" alt="photo">
+        <img src="./img/img1.jpg" alt="도정인 프로필 사진">
         <div class="about_txt">
-          <h4>브랜드의 이야기를 온·오프라인 콘텐츠로 구현하는 디자이너 도정인</h4>
-          <p class="txt1">웹디자인 실무 경험을 바탕으로 브랜드·SNS·영상·인쇄물 등 다양한 매체의 콘텐츠를 제작합니다.</p>
-          <p class="txt2">목적과 사용 환경을 고려해 실제 활용 가능한 디자인 결과물로 구체화하는 데 강점이 있습니다.</p>
+          <h4>메시지를 콘텐츠로, 콘텐츠를 반응으로 만드는 도정인</h4>
+          <p class="txt1">유아교육 현장에서 5년간 눈높이에 맞춰 말하고 전달하는 일을 했습니다.<br>
+            그 경험을 바탕으로 타깃의 입장에서 메시지를 정리하고, SNS 콘텐츠·영상·인쇄물로 구체화합니다.</p>
+          <p class="txt2">기획 의도를 먼저 세우고, 제작한 뒤, 반응을 보며 다시 개선하는 과정을 직접 운영하는 인스타툰 계정에서 실천하고 있습니다.</p>
           <ul class="about_li">
-            <li>#소통</li>
-            <li>#브랜드콘텐츠</li>
-            <li>#온오프라인</li>
+            <li>#타깃이해</li>
+            <li>#기획부터제작까지</li>
+            <li>#SNS콘텐츠</li>
+            <li>#영상편집</li>
             <li>#실행력</li>
           </ul>
         </div>
       </div>
     </div>
-  </div><!--about_wrap_e-->
-  <div id="PROJECTS_wrap"><!--projects_wrap_s-->
+  </section>
+
+  <!-- ===================== 01 CONTENT & SNS ===================== -->
+  <section id="CONTENT_wrap" class="sec">
+    <div class="artwork_img">
+      <img src="./img/Isolation_Mode.png" alt="">
+    </div>
     <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
-      <h3>PROJECTS</h3>
+      <h3>CONTENT &amp; SNS</h3>
     </div>
-    <div class="project_img">
-      <img src="./img/Group 3.png" alt="group">
+
+    <!-- 인스타툰 -->
+    <div class="case" data-aos="fade-up" data-aos-offset="200">
+      <a class="case_img" href="https://www.instagram.com/doraz_ii/" target="_blank" rel="noopener noreferrer">
+        <img src="./img/insta_tooon.jpg" alt="인스타툰 대표 이미지">
+      </a>
+      <div class="case_txt">
+        <h4 class="project_title project-label">01 · CONTENT CREATION</h4>
+        <h4 class="case_title">공감형 인스타툰 운영 <span>@doraz_ii</span></h4>
+        <p>일상 에피소드와 작품 후기를 캐러셀 인스타툰으로 기획·제작하고, 인스타그램 인사이트로 반응을 기록하며 포맷을 개선하고 있습니다.</p>
+        <dl class="project-meta">
+          <div><dt>운영 기간</dt><dd>2026.09 – 현재 · 게시물 12개 (약 주 1회)</dd></div>
+          <div><dt>포맷</dt><dd>인스타그램 캐러셀 (5–8장)</dd></div>
+          <div><dt>담당</dt><dd>주제 선정 · 스토리 · 작화 · 업로드 · 인사이트 기록</dd></div>
+          <div><dt>사용 도구</dt><dd>Procreate · Google Sheets (주간 인사이트 분석)</dd></div>
+        </dl>
+        <div class="projcet_btn_box">
+          <a href="https://www.instagram.com/doraz_ii/" target="_blank" rel="noopener noreferrer" class="project_btn">Instagram</a>
+        </div>
+      </div>
     </div>
-    <div data-aos="fade-right" data-aos-offset="500" data-aos-easing="ease-in-sine">
+
+    <!-- 인스타툰 인사이트 -->
+    <div class="insight" data-aos="fade-up" data-aos-offset="200">
+      <div class="insight_head">
+        <h4 class="project_title project-label">INSIGHT · 데이터로 본 인스타툰</h4>
+        <p class="insight_note">2026.09.22–12.07 · 게시물 12개 · 인스타그램 인사이트 기준 (도달 30~162, 소규모 데이터)</p>
+      </div>
+      <div class="insight_grid">
+        <article class="insight_card">
+          <span class="insight_no">INSIGHT 01</span>
+          <h5>팔로워 밖에 닿은 후기·자기소개</h5>
+          <dl>
+            <dt>관찰</dt>
+            <dd>도달 상위 2개: 치이카와 후기 162 · 도라지 소개서 81 (나머지 10개 평균 약 42). 팔로우 2건은 모두 이 두 게시물에서 나옴</dd>
+            <dt>시사점</dt>
+            <dd>후기는 이미 관심 있는 작품 키워드로, 자기소개는 프로필 방문(9, 최다)으로 이어진 것으로 보임</dd>
+          </dl>
+        </article>
+        <article class="insight_card">
+          <span class="insight_no">INSIGHT 02</span>
+          <h5>댓글은 내 경험을 푼 에피소드에서</h5>
+          <dl>
+            <dt>관찰</dt>
+            <dd>단발 에피소드 9편은 댓글 6~10개, 썰 시리즈 3편은 0~4개. 시리즈 1→3탄 도달은 46→40→44로 유지에 그침</dd>
+            <dt>시사점</dt>
+            <dd>시리즈는 팔로워 비중이 85~92%라 기존 팔로워 안에서만 소비된 것으로 보임</dd>
+          </dl>
+        </article>
+        <article class="insight_card">
+          <span class="insight_no">INSIGHT 03</span>
+          <h5>반응은 첫 장에 몰리고 저장·공유는 0</h5>
+          <dl>
+            <dt>관찰</dt>
+            <dd>캐러셀 11개 중 10개가 좋아요를 첫 장에 집중. 12개 모두 저장 0 · 공유 0</dd>
+            <dt>시사점</dt>
+            <dd>첫 장 훅은 작동하지만 저장·공유할 이유는 약함. 12월 도달은 4편 연속 하락(48→40→38→32)</dd>
+          </dl>
+        </article>
+      </div>
+      <p class="insight_next"><strong>다음 개선</strong> 후기·자기소개 포맷을 늘리고, 마지막 컷에 저장 유도를 넣어 2~4주간 도달·저장 변화를 비교합니다.</p>
+    </div>
+
+    <!-- 카드뉴스 -->
+    <div class="case case_rev" data-aos="fade-up" data-aos-offset="200">
+      <a class="case_img" href="https://djeongin97-sketch.github.io/cardnews_Nha-Trang/" target="_blank" rel="noopener noreferrer">
+        <img src="./img/cardnews_na.jpg" alt="나트랑 여행 카드뉴스">
+      </a>
+      <div class="case_txt">
+        <h4 class="project_title project-label">02 · CARD NEWS</h4>
+        <h4 class="case_title">나트랑 여행 정보 카드뉴스</h4>
+        <p>여행 정보를 한눈에 보고 저장하기 쉽도록 정리한 인스타그램용 세로형 카드뉴스입니다.</p>
+        <dl class="project-meta">
+          <div><dt>포맷</dt><dd>인스타그램 4:5 세로형 카드뉴스</dd></div>
+          <div><dt>담당</dt><dd>정보 정리 · 구성 · 디자인</dd></div>
+        </dl>
+        <div class="projcet_btn_box">
+          <a href="https://djeongin97-sketch.github.io/cardnews_Nha-Trang/" target="_blank" rel="noopener noreferrer" class="project_btn">View Card News</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 02 VIDEO ===================== -->
+  <section id="VIDEO_wrap" class="sec">
+    <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
+      <h3>VIDEO</h3>
+    </div>
+    <div class="case" data-aos="fade-up" data-aos-offset="200">
+      <a class="case_img" href="https://djeongin97-sketch.github.io/video/" target="_blank" rel="noopener noreferrer">
+        <img src="./img/videoo_main.png" alt="영상 편집 작업">
+      </a>
+      <div class="case_txt">
+        <h4 class="project_title project-label">03 · VIDEO EDITING</h4>
+        <h4 class="case_title">아담스펫 유튜브 콘텐츠 편집</h4>
+        <p>웹싱크 재직 중 진행한 반려동물 브랜드의 유튜브 콘텐츠 편집입니다.</p>
+        <dl class="project-meta">
+          <div><dt>구분</dt><dd>웹싱크 재직 중 실무 프로젝트</dd></div>
+          <div><dt>담당</dt><dd>컷 편집 · 장면 확대 및 강조 · 자막 · 흐름 조정</dd></div>
+          <div><dt>사용 도구</dt><dd>Vrew</dd></div>
+        </dl>
+        <div class="projcet_btn_box">
+          <a href="https://djeongin97-sketch.github.io/adamspet/" target="_blank" rel="noopener noreferrer" class="project_btn">ADAMS PET</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 벚꽃 플래시몹 -->
+    <div class="video_feature" data-aos="fade-up" data-aos-offset="200">
+      <div class="video_embed">
+        <iframe src="https://www.youtube-nocookie.com/embed/AWghuykZl0k" title="벚꽃 플래시몹 공연 영상"
+          loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="case_txt">
+        <h4 class="project_title project-label">VIDEO · PERFORMANCE</h4>
+        <h4 class="case_title">벚꽃 플래시몹 공연 영상 편집</h4>
+        <dl class="project-meta">
+          <div><dt>담당</dt><dd>컷 편집 · 자막 · 싱크 조정</dd></div>
+          <div><dt>사용 도구</dt><dd>Premiere Pro</dd></div>
+        </dl>
+        <div class="projcet_btn_box">
+          <a href="https://youtu.be/AWghuykZl0k" target="_blank" rel="noopener noreferrer" class="project_btn">YouTube에서 보기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 03 BRAND ===================== -->
+  <section id="BRAND_wrap" class="sec">
+    <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
+      <h3>BRAND DESIGN</h3>
+    </div>
+    <div data-aos="fade-up" data-aos-offset="200">
       <div class="main_project">
-        <h4 class="project_title project-label">01 · BRAND DESIGN</h4>
+        <h4 class="project_title project-label">04 · BRAND DESIGN</h4>
         <div class="img_wrap">
           <div class="img1">
-            <div class="brand_hover">
-              <img src="./img/ATTI1.png" alt="atti">
-            </div>
+            <div class="brand_hover"><img src="./img/ATTI1.png" alt="아띠상점 브랜드"></div>
           </div>
           <div class="img2">
-            <div class="brand_hover2">
-              <img class="atti2" src="./img/ATTI2.png" alt="atti">
-            </div>
+            <div class="brand_hover2"><img src="./img/ATTI2.png" alt="아띠상점 패키지"></div>
             <div class="mi_img">
-              <div class="brand_hover3">
-                <img src="./img/ATTI3.png" alt="atti">
-              </div>
-              <div class="brand_hover3">
-                <img src="./img/ATTI4.png" alt="atti">
-              </div>
+              <div class="brand_hover3"><img src="./img/ATTI3.png" alt="아띠상점 상품"></div>
+              <div class="brand_hover3"><img src="./img/ATTI4.png" alt="아띠상점 화면"></div>
             </div>
           </div>
         </div>
         <div class="projcet_btn_box">
           <a href="https://djeongin97-sketch.github.io/attishop/" target="_blank" rel="noopener noreferrer" class="project_btn">View Website</a>
-          <a href="https://djeongin97-sketch.github.io/atti_bi_bx_guide/" target="_blank" class="project_btn">BI&BX
-            Guide</a>
-          <a href="https://djeongin97-sketch.github.io/atti_web_guide/" target="_blank" class="project_btn">Web
-            Guide</a>
-          <a href="https://djeongin97-sketch.github.io/atti_e_book/" target="_blank" class="project_btn">
-            E-book</a>
+          <a href="https://djeongin97-sketch.github.io/atti_bi_bx_guide/" target="_blank" rel="noopener noreferrer" class="project_btn">BI&amp;BX Guide</a>
+          <a href="https://djeongin97-sketch.github.io/atti_web_guide/" target="_blank" rel="noopener noreferrer" class="project_btn">Web Guide</a>
+          <a href="https://djeongin97-sketch.github.io/atti_e_book/" target="_blank" rel="noopener noreferrer" class="project_btn">E-book</a>
         </div>
         <h4 class="project_title">한국 전통 브랜드 아띠상점</h4>
         <p>젊은 고객이 한국 전통 디저트를 친근하게 경험할 수 있도록 브랜드와 온라인 쇼핑몰을 기획했습니다.</p>
@@ -136,423 +259,193 @@
           <div><dt>프로젝트 구분</dt><dd>나래디자인학원 교육 과정 프로젝트</dd></div>
           <div><dt>담당 업무</dt><dd>브랜드 콘셉트, 로고·패키지, 상품 화면, 쇼핑몰 UI, BI·BX 가이드</dd></div>
           <div><dt>작업 과정</dt><dd>경쟁 브랜드 조사와 타깃 분석을 바탕으로 시안을 제작하고 정보 가독성과 구매 흐름을 개선했습니다.</dd></div>
-          <div><dt>담당 범위</dt><dd>브랜드 콘셉트 기획 및 디자인, 온라인 스토어 퍼블리싱</dd></div>
           <div><dt>사용 도구</dt><dd>Figma · Photoshop · Illustrator · HTML · CSS · JavaScript</dd></div>
         </dl>
       </div>
     </div>
-    <div data-aos="fade-right" data-aos-offset="500" data-aos-easing="ease-in-sine">
-      <div class="main_project">
-          <h4 class="project_title project-label">WEB DESIGN · REDESIGN</h4>
-        <div class="img_wrap">
-          <div class="img_box">
-            <div class="img1">
-              <div class="brand_hover">
-                <img class="atti" src="./img/JELLY1.png" alt="atti">
-              </div>
-            </div>
-          </div>
-          <div class="img2">
-            <div class="brand_hover2">
-              <img class="atti2" src="./img/JELLY2.png" alt="atti">
-            </div>
-            <div class="mi_img">
-              <div class="brand_hover3">
-                <img class="atti3" src="./img/JELLY3.png" width="305px" alt="atti">
-              </div>
-              <div class="brand_hover3">
-                <img class="atti4" src="./img/JELLY4.png" width="305px" alt="atti">
-              </div>
-            </div>
-          </div>
-        </div>
+  </section>
+
+  <!-- ===================== 04 PRINT ===================== -->
+  <section id="print_wrap" class="sec">
+    <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
+      <h3>PRINT DESIGN</h3>
+    </div>
+    <div class="print_box">
+      <img src="./img/리플렛 바깥쪽.png" alt="글로벌 파트너스 리플렛 바깥쪽">
+      <img src="./img/리플렛 안쪽.png" alt="글로벌 파트너스 리플렛 안쪽">
+    </div>
+    <div class="print_desc">
+      <h4 class="project_title project-label">05 · PRINT DESIGN</h4>
+      <h4 class="project_title">글로벌 파트너스 리플렛 · 전단지</h4>
+      <p>외식업 사업주에게 외국인 전문 요리사 초청 서비스를 한눈에 전달하는 홍보물입니다.</p>
+      <dl class="project-meta">
+        <div><dt>구분</dt><dd>웹싱크 재직 중 실무 프로젝트</dd></div>
+        <div><dt>제작물</dt><dd>2단 접지 리플렛 · 홍보 전단지</dd></div>
+        <div><dt>진행 과정</dt><dd>자료 전달 → 레퍼런스 조사 → 시안 제작 → 컨펌 및 수정 → 인쇄 발주</dd></div>
+        <div><dt>담당 업무</dt><dd>정보 구성, 레이아웃 디자인, 이미지 보정, 인쇄용 데이터 제작</dd></div>
+        <div><dt>사용 도구</dt><dd>Illustrator · Photoshop</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ===================== 05 WEB & AI ===================== -->
+  <section id="WEB_wrap" class="sec">
+    <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
+      <h3>WEB &amp; AI</h3>
+    </div>
+
+    <div class="web_grid">
+      <div class="web_item" data-aos="fade-up" data-aos-offset="200">
+        <a class="web_thumb" href="https://djeongin97-sketch.github.io/jellymallow/" target="_blank" rel="noopener noreferrer">
+          <img src="./img/JELLY1.png" alt="젤리멜로 반응형 리디자인">
+        </a>
+        <h4 class="project_title project-label">WEB · REDESIGN</h4>
+        <h4 class="project_title">젤리멜로 반응형 리디자인</h4>
+        <p>유아 패션 브랜드 웹사이트를 PC·태블릿·모바일에서 상품 콘텐츠를 일관되게 볼 수 있도록 재구성했습니다.</p>
+        <dl class="project-meta">
+          <div><dt>구분</dt><dd>나래디자인학원 교육 과정</dd></div>
+          <div><dt>담당</dt><dd>화면 분석 · 반응형 레이아웃 · 퍼블리싱</dd></div>
+        </dl>
         <div class="projcet_btn_box">
           <a href="https://djeongin97-sketch.github.io/jellymallow/" target="_blank" rel="noopener noreferrer" class="project_btn">View Website</a>
-          <!-- <a href="#" target="_blank" class="project_btn">BI&BX Guide</a>
-                <a href="#" target="_blank" class="project_btn">Web Guide</a>-->
         </div>
-        <h4 class="project_title">젤리멜로 웹사이트 반응형 리디자인</h4>
-        <p>기존 유아 패션 브랜드 젤리멜로의 웹사이트를 다양한 화면 크기에서 편리하게 이용할 수 있도록 재구성한 반응형 웹 리디자인 프로젝트입니다.</p>
+      </div>
+      <div class="web_item" data-aos="fade-up" data-aos-offset="200">
+        <div class="web_thumb">
+          <img src="./img/headerFrame 29 (1).jpg" alt="웹싱크 홈페이지 리뉴얼 시안">
+        </div>
+        <h4 class="project_title project-label">WEB · PRACTICAL</h4>
+        <h4 class="project_title">웹싱크 홈페이지 리뉴얼</h4>
+        <p>AI·SI 솔루션 기업 홈페이지 리뉴얼 시안 제작에 참여했습니다.</p>
         <dl class="project-meta">
-          <div><dt>프로젝트 구분</dt><dd>나래디자인학원 교육 과정 리디자인 프로젝트</dd></div>
-          <div><dt>담당 업무</dt><dd>기존 화면 분석, 반응형 레이아웃 설계, 웹 퍼블리싱</dd></div>
-          <div><dt>작업 목표</dt><dd>PC·태블릿·모바일에서 일관된 쇼핑 경험과 콘텐츠 가독성 제공</dd></div>
-        </dl>
-      </div>
-      <div data-aos="fade-right" data-aos-offset="500" data-aos-easing="ease-in-sine">
-        <div class="main_project">
-        <h4 class="project_title project-label">WEB DESIGN · PRACTICAL</h4>
-          <div class="img_wrap">
-            <div class="img_box">
-              <div class="img1">
-                <div class="brand_hover">
-                  <img class="atti" src="./img/headerFrame 29 (1).jpg" width="100%" alt="atti">
-                </div>
-              </div>
-            </div>
-            <div class="img2">
-              <div class="brand_hover2">
-                <img class="atti2" src="./img/businessFrame 29 (1).jpg" width="578PX" alt="atti">
-              </div>
-              <div class="mi_img">
-                <div class="brand_hover3">
-                  <img class="atti3" src="./img/techFrame 29 (1).jpg" width="305px" alt="atti">
-                </div>
-                <div class="brand_hover3">
-                  <img class="atti4" src="./img/projectFrame 29 (1).jpg" width="305px" alt="atti">
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="projcet_btn_box">
-            <!--<a href="https://www.figma.com/design/MWYKK4838a2guuSTFJnfYz/Untitled?node-id=660-367&t=bvBNMCMtv8YaS5Ty-1"
-              target="_blank" class="project_btn">Figma</a>-->
-            <!-- <a href="#" target="_blank" class="project_btn">BI&BX Guide</a>
-                <a href="#" target="_blank" class="project_btn">Web Guide</a>-->
-          </div>
-          <h4 class="project_title">WEBTHINK 홈페이지 리뉴얼</h4>
-          <p>AI·SI 솔루션 기업 홈페이지 리뉴얼 시안 제작에 참여했습니다. Figma를 활용해 벤치마킹, 정보 구조 검토, 주요 화면 시안 제작을 진행했습니다.</p>
-          <dl class="project-meta">
-            <div><dt>담당 업무</dt><dd>레퍼런스 조사, 경쟁사 벤치마킹, UI 시안 제작</dd></div>
-            <div><dt>사용 도구</dt><dd>Figma · Photoshop</dd></div>
-          </dl>
-        </div>
-      </div>
-    </div><!--projects_wrap_e-->
-     <div id="ARTWORK_wrap"><!--artwork_wrap_s-->
-      <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
-        <h3>CONTENT · VIDEO · SNS</h3>
-      </div>
-      <div class="artwork_img">
-        <img src="./img/Isolation_Mode.png" alt="img">
-      </div>
-      <div class="artwork_box">
-        
-        <div>
-          <div class="awesome-img">
-            <a href="https://djeongin97-sketch.github.io/video/">
-              <img src="./img/videoo_main.png" alt="artwork">
-            </a>
-            <div class="add-actions text-center">
-              <div class="project-dec">
-                  <h4 class="videoo">VIDEO EDITING</h4>
-                  <span class="short"><a href="https://djeongin97-sketch.github.io/adamspet/" target="_blank" rel="noopener noreferrer">ADAMS PET — YouTube Contents</a></span>
-                  <br><span class="art_sub1">전 직장 유튜브 콘텐츠 편집<br><span class="art_subb1">컷 편집 · 장면 확대 및 강조 · 자막 · 흐름 조정<br>사용 툴: Vrew</span></span>
-                  <br><span class="shortt"><a href="https://djeongin97-sketch.github.io/video/" target="_blank" rel="noopener noreferrer">Performance Video Editing</a></span>
-                  <br><span class="art_sub2">담당: 영상 편집</span>
-              </div>
-            </div>
-          </div>
-          <div class="artwork_text">
-            <P>아담스펫 실무 콘텐츠 편집</P>
-          </div>
-        </div>
-        <div>
-          <!-- 프레임 -->
-          <div class="awesome-img">
-            <a href="https://www.instagram.com/doraz_ii/">
-              <img src="./img/insta_tooon.jpg" alt="artwork">
-            </a>
-            <!-- 틀 프레임 -->
-            <div class="add-actions text-center">
-              <div class="project-dec">
-                <a href="https://www.instagram.com/doraz_ii/" target="_blank">
-                  <h4 class="instaa">CONTENT DESIGN</h4>
-                  <span class="tooon">인스타툰 · SNS 콘텐츠</span>
-                  <br><span class="art_sub3">개인 제작 콘텐츠</span><br><span class="art_subb3">사용 툴 : Procreate</span>
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="artwork_text">
-            <P>브랜드 메시지를 쉽게 전달하는 SNS 콘텐츠 작업</P>
-          </div>
-        </div>
-        <div>
-          <div class="awesome-img">
-            <a href="https://djeongin97-sketch.github.io/cardnews_Nha-Trang/">
-              <img src="./img/cardnews_na.jpg" alt="artwork">
-            </a>
-            <div class="add-actions text-center">
-              <div class="project-dec">
-                <a href="https://djeongin97-sketch.github.io/cardnews_Nha-Trang/" target="_blank">
-                  <h4 class="card">카드뉴스</h4>
-                  <span class="nat">나트랑 여행 카드뉴스</span>
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="artwork_text">
-            <P>4:5 비율의 세로형 SNS 카드 뉴스 디자인
-          </div>
-          </P>
-        </div>
-      </div>
-    </div><!--artwork_wrap_e-->
-    <div id="print_wrap"><!--print_wrap-s-->
-      <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
-        <h3>PRINT DESIGN</h3>
-      </div>
-      <div class="print_box">
-        <img src="./img/리플렛 바깥쪽.png" alt="리플렛">
-        <img src="./img/리플렛 안쪽.png" alt="리플렛 안쪽">
-      </div>
-      <div class="print_desc">
-        <h4 class="project_title">글로벌 파트너스 리플렛 · 전단지</h4>
-        <p>외식업체와 사업주를 위한 외국인 전문 요리사 초청 서비스 홍보용 인쇄물입니다.</p>
-        <dl class="project-meta">
-          <div><dt>제작물</dt><dd>2단 접지 리플렛 · 홍보 전단지</dd></div>
-          <div><dt>담당 업무</dt><dd>정보 구성, 레이아웃 디자인, 이미지 보정, 인쇄용 데이터 제작</dd></div>
-          <div><dt>사용 도구</dt><dd>Illustrator · Photoshop</dd></div>
+          <div><dt>구분</dt><dd>웹싱크 재직 중 실무 프로젝트</dd></div>
+          <div><dt>담당</dt><dd>레퍼런스 조사 · 경쟁사 벤치마킹 · UI 시안 제작</dd></div>
+          <div><dt>사용 도구</dt><dd>Figma · Photoshop</dd></div>
         </dl>
       </div>
     </div>
-    <!--print_wrap_e-->
-    <div id="AI_wrap"><!--ai_wrap_s-->
-      <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
-              <h3>ADDITIONAL SKILLS</h3>
+
+    <div class="ai_head">
+      <h4 class="project_title project-label">AI · 콘텐츠 제작에 AI를 쓰는 방식</h4>
+      <p>기획과 판단은 직접 하고, AI는 대본 초안·검수·개발 협업 도구로 활용합니다.</p>
+    </div>
+    <div class="ai_box">
+      <div class="ai_card" data-aos="fade-up" data-aos-offset="200" data-aos-easing="ease-in-sine">
+        <div class="ai_img ai_img_text"><span>Script</span></div>
+        <h4 class="project_title">영상 대본 작성</h4>
+        <p>어린이집 체험 영상 공모전 출품작의 대본 초안을 ChatGPT로 작성하고, 촬영·편집은 직접 진행했습니다.</p>
+        <dl class="project-meta">
+          <div><dt>사용 도구</dt><dd>ChatGPT</dd></div>
+        </dl>
       </div>
-      <div class="ai_box">
-        <div class="ai_card" data-aos="fade-up" data-aos-offset="200" data-aos-easing="ease-in-sine">
-          <div class="ai_img">
-            <img src="./img/ai_guitar_app.png" alt="김해기타살롱 예약앱">
-          </div>
-          <h4 class="project_title">웹앱 개발 · 김해기타살롱 예약앱</h4>
-          <p>Claude와 협업해 연습실 실시간 예약 웹앱을 개발했습니다. 날짜별 예약 그룹화, Firestore 실시간 동기화, 시간대(UTC) 처리 등 실제 기능 구현까지 함께 진행했습니다.</p>
-          <dl class="project-meta">
-            <div><dt>AI 활용</dt><dd>Claude와 협업하여 Firebase Firestore 기반 예약 로직·실시간 동기화 구현</dd></div>
-            <div><dt>본인 역할</dt><dd>요구사항 정의(요일별 이용 제한 등 비즈니스 로직), 디자인 검토, 배포</dd></div>
-            <div><dt>사용 도구</dt><dd>Claude · HTML · CSS · jQuery · Firebase</dd></div>
-          </dl>
-        </div>
+      <div class="ai_card" data-aos="fade-up" data-aos-offset="200" data-aos-easing="ease-in-sine">
+        <div class="ai_img"><img src="./img/ai_gemini_feedback.png" alt="Gemini 영상 피드백 화면"></div>
+        <h4 class="project_title">업로드 전 영상 검수</h4>
+        <p>직접 촬영·편집한 쇼츠를 업로드 전에 Gemini에 보여주고, 흐름·자막에 대한 피드백을 받아 점검했습니다.</p>
+        <dl class="project-meta">
+          <div><dt>사용 도구</dt><dd>Gemini</dd></div>
+        </dl>
       </div>
-    </div><!--ai_wrap_e-->
-  </div>
-  <div id="myroad"><!--myroad_s-->
+      <div class="ai_card" data-aos="fade-up" data-aos-offset="200" data-aos-easing="ease-in-sine">
+        <div class="ai_img"><img src="./img/ai_guitar_app.png" alt="김해기타살롱 예약앱"></div>
+        <h4 class="project_title">김해기타살롱 예약 웹앱</h4>
+        <p>Claude와 협업해 연습실 실시간 예약 웹앱을 개발했습니다.</p>
+        <dl class="project-meta">
+          <div><dt>본인 역할</dt><dd>요구사항 정의(요일별 이용 제한 등), 디자인 검토, 배포</dd></div>
+          <div><dt>사용 도구</dt><dd>Claude · HTML · CSS · jQuery · Firebase</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MY ROAD ===================== -->
+  <section id="myroad">
     <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
       <h3>MY ROAD</h3>
     </div>
     <div class="myroad_box">
       <div class="timeline">
-        <h4>License</h4>
-        <div class="timeline-column">
-          <a href="#myroad">
-            <p class="timeline-item">
-              <div class="myroad_title">유치원정교사자격증</div>
-          </a>
-          <div class="date">
-            2급
-            <br>2020.02
-          </div>
-          </p>
-          <a href="#myroad">
-            <p class="timeline-item">
-              <div class="myroad_title">사회복지사자격증</div>
-          </a>
-          <div class="date">
-            2급
-            <br>2023.10
-          </div>
-          </p>
-          <a href="#myroad">
-            <p class="timeline-item">
-              <div class="myroad_title">보육교사자격증</div>
-          </a>
-          <div class="date">
-            1급
-            <br>2024.11
-          </div>
-          </p>
-
-          <a href="#myroad">
-            <p class="timeline-item">
-              <div class="myroad_title">웹디자인개발기능사</div>
-          </a>
-          <div class="date">
-            필기 합격
-            <br>2025.10
-          </div>
-          </p>
-
-          <a href="#myroad">
-            <p class="timeline-item">
-              <div class="myroad_title">GTQ</div>
-          </a>
-          <div class="date">
-            2급
-            <br>2025.10
-          </div>
-          </p>
-
-
-        </div>
-      </div>
-      <div>
-        <h4>Education</h4>
-        <div class="timeline-column">
-          <a href="#myroad">
-            <p class="timeline-item">
-              <div class="myroad_title">장유고등학교</div>
-          </a>
-          <div class="date">
-            졸업
-            <br>2013.03-2016.02
-          </div>
-          </p>
-
-          <a href="#myroad">
-            <p class="timeline-item">
-              <div class="myroad_title">창신대학교</div>
-          </a>
-          <div class="date">
-            유아교육과 졸업
-            <br>2016.03-2020.02
-          </div>
-          </p>
-          <a href="#myroad">
-            <p class="timeline-item">
-              <div class="myroad_title">나래디자인학원</div>
-          </a>
-          <div class="date">
-            수료
-            <br>2025.06-2025.10
-          </div>
-          </p>
-        </div>
-      </div>
-      <div>
         <h4>Experience</h4>
         <div class="timeline-column">
-          <a href="#myroad">
-            <p class="timeline-item">
-              <div class="myroad_title">동우유치원</div>
-          </a>
-          <div class="date">
-            부담임교사
-            <br>2020.03-2021.02
-          </div>
-          </p>
-
-          <a href="#myroad">
-            <p class="timeline-item">
-              <div class="myroad_title">아이성어린이집</div>
-          </a>
-          <div class="date">
-            담임교사
-            <br>2021.05-2022.02
-          </div>
-          </p>
-          <div class="road_hover">
-            <a href="#myroad">
-              <p class="timeline-item">
-                <div class="myroad_title">관동아이숲어린이집</div>
-            </a>
-            <div class="date">
-              담임교사
-              <br>2022.03-2025.02
-            </div>
-            </p>
-          </div>
-          <div class="road_hover">
-            <a href="#myroad">
-              <p class="timeline-item">
-                <div class="myroad_title">(주)웹싱크</div>
-            </a>
-            <div class="date">
-              웹디자이너
-              <br>2025.12-2026.05
-            </div>
-            </p>
-          </div>
+          <div class="myroad_title">(주)웹싱크</div>
+          <div class="date">웹디자이너 · 콘텐츠 제작<br>2025.12-2026.05</div>
+          <div class="myroad_title">관동아이숲어린이집</div>
+          <div class="date">담임교사<br>2022.03-2025.02</div>
+          <div class="myroad_title">아이성어린이집</div>
+          <div class="date">담임교사<br>2021.05-2022.02</div>
+          <div class="myroad_title">동우유치원</div>
+          <div class="date">부담임교사<br>2020.03-2021.02</div>
+        </div>
+      </div>
+      <div class="timeline">
+        <h4>Education</h4>
+        <div class="timeline-column">
+          <div class="myroad_title">나래디자인학원</div>
+          <div class="date">웹디자인 과정 수료<br>2025.06-2025.10</div>
+          <div class="myroad_title">창신대학교</div>
+          <div class="date">유아교육과 졸업<br>2016.03-2020.02</div>
+          <div class="myroad_title">장유고등학교</div>
+          <div class="date">졸업<br>2013.03-2016.02</div>
+        </div>
+      </div>
+      <div class="timeline">
+        <h4>License</h4>
+        <div class="timeline-column">
+          <div class="myroad_title">웹디자인개발기능사</div>
+          <div class="date">필기 합격<br>2025.10</div>
+          <div class="myroad_title">GTQ</div>
+          <div class="date">2급<br>2025.10</div>
+          <div class="myroad_title">보육교사자격증</div>
+          <div class="date">1급<br>2024.11</div>
+          <div class="myroad_title">사회복지사자격증</div>
+          <div class="date">2급<br>2023.10</div>
+          <div class="myroad_title">유치원정교사자격증</div>
+          <div class="date">2급<br>2020.02</div>
         </div>
       </div>
     </div>
-  </div><!--myroad_e-->
+  </section>
 
-  <div id="skill_wrap"><!--skill_wrap_s-->
+  <!-- ===================== SKILL ===================== -->
+  <section id="skill_wrap">
     <div class="skill_title">
       <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
         <h3>SKILLS</h3>
       </div>
     </div>
     <div class="skills">
-      <div class="skill skill-legacy">
-        <div class="circle" data-percent="75">
-          <svg>
-            <circle class="bg" cx="110" cy="110" r="100"></circle>
-            <circle class="progress" cx="110" cy="110" r="100"></circle>
-          </svg>
-          <div class="inner">
-            <span class="percent">75%</span>
-            <p>Illustrator</p>
-          </div>
-        </div>
-        <!-- 2번째 -->
-        <div class="circle" data-percent="80">
-          <svg>
-            <circle class="bg" cx="110" cy="110" r="100"></circle>
-            <circle class="progress" cx="110" cy="110" r="100"></circle>
-          </svg>
-          <div class="inner">
-            <span class="percent">80%</span>
-            <p>Photoshop</p>
-          </div>
-        </div>
-        <!-- 3번째 -->
-        <div class="circle" data-percent="70">
-          <svg>
-            <circle class="bg" cx="110" cy="110" r="100"></circle>
-            <circle class="progress" cx="110" cy="110" r="100"></circle>
-          </svg>
-          <div class="inner">
-            <span class="percent">70%</span>
-            <p>Indesign</p>
-          </div>
-        </div>
-        <!-- 4번째 -->
-        <div class="circle" data-percent="80">
-          <svg>
-            <circle class="bg" cx="110" cy="110" r="100"></circle>
-            <circle class="progress" cx="110" cy="110" r="100"></circle>
-          </svg>
-          <div class="inner">
-            <span class="percent">80%</span>
-            <p>Premiere Pro</p>
-          </div>
-        </div>
-        <!-- 5번째 -->
-        <div class="circle" data-percent="90">
-          <svg>
-            <circle class="bg" cx="110" cy="110" r="100"></circle>
-            <circle class="progress" cx="110" cy="110" r="100"></circle>
-          </svg>
-          <div class="inner">
-            <span class="percent">90%</span>
-            <p>Figma</p>
-          </div>
-        </div>
-        <!-- 6번째 -->
-        <div class="circle" data-percent="80">
-          <svg>
-            <circle class="bg" cx="110" cy="110" r="100"></circle>
-            <circle class="progress" cx="110" cy="110" r="100"></circle>
-          </svg>
-          <div class="inner">
-            <span class="percent">80%</span>
-            <p>Visual Studio Code</p>
-          </div>
-        </div>
-      </div>
       <div class="skill-groups">
-        <div class="skill-group"><h4>DESIGN</h4><p>Photoshop · Illustrator · InDesign · Figma</p></div>
-        <div class="skill-group"><h4>VIDEO</h4><p>Premiere Pro · CapCut · Vrew</p></div>
-        <div class="skill-group"><h4>WEB</h4><p>HTML · CSS · JavaScript · jQuery</p></div>
-        <div class="skill-group"><h4>AI</h4><p>ChatGPT · Claude</p></div>
+        <div class="skill-group">
+          <h4>DESIGN</h4>
+          <p>Photoshop · Illustrator · InDesign · Figma · Procreate</p>
+          <span>인스타툰, 카드뉴스, 브랜드 · 인쇄물</span>
+        </div>
+        <div class="skill-group">
+          <h4>VIDEO</h4>
+          <p>Premiere Pro · CapCut · Vrew</p>
+          <span>유튜브 콘텐츠, 공연 영상 편집</span>
+        </div>
+        <div class="skill-group">
+          <h4>CONTENT</h4>
+          <p>레퍼런스·경쟁사 조사 · 인스타그램 인사이트 분석</p>
+          <span>아띠상점 기획, 인스타툰 주간 분석</span>
+        </div>
+        <div class="skill-group">
+          <h4>AI</h4>
+          <p>ChatGPT · Claude · Gemini</p>
+          <span>대본 초안, 영상 검수, 웹앱 협업</span>
+        </div>
+        <div class="skill-group">
+          <h4>WEB</h4>
+          <p>HTML · CSS · JavaScript · jQuery</p>
+          <span>쇼핑몰 퍼블리싱, 예약 웹앱</span>
+        </div>
       </div>
     </div>
-  </div><!--skill_wrap_e-->
+  </section>
 
-  <div id="CONTACT"><!--contant_s-->
+  <!-- ===================== CONTACT ===================== -->
+  <section id="CONTACT">
     <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
       <h3>CONTACT</h3>
     </div>
@@ -562,105 +455,29 @@
         <p>이력서에 기재</p>
       </div>
       <div class="col-md-4">
+        <h4>Email</h4>
+        <p><a href="mailto:dk4143@naver.com">dk4143@naver.com</a></p>
+      </div>
+      <div class="col-md-4">
+        <h4>Instagram</h4>
+        <p><a href="https://www.instagram.com/doraz_ii/" target="_blank" rel="noopener noreferrer">@doraz_ii</a></p>
+      </div>
+      <div class="col-md-4">
         <h4>Address</h4>
         <p>경남 김해시</p>
       </div>
-      <div class="col-md-4">
-        <h4>Email</h4>
-        <p>dk4143@naver.com</p>
-      </div>
     </div>
-  </div><!--contact_e-->
-    <div id="footer"><!--footer_s-->
-      <p>© 2026 Do Jeong In. All rights reserved.</p>
-    </div><!--footer_e-->
+  </section>
 
+  <div id="footer">
+    <p>© 2026 Do Jeong In. All rights reserved.</p>
+  </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <!-- 다운로드 한 제이쿼리 소스 연결 -->
-    <script src="./js/jquery-3.7.1.min.js"></script>
-    <script src="js/main.js"></script>
-    <script src="./js/script.js"></script>
-
-    <script>
-      // ---------------------------
-      // 스킬 부분
-      document.addEventListener("DOMContentLoaded", () => {
-        const circles = document.querySelectorAll(".circle");
-
-        const animateCircle = (circle) => {
-          const target = parseInt(circle.getAttribute("data-percent"));
-          const progress = circle.querySelector(".progress");
-          const percentText = circle.querySelector(".percent");
-          const circumference = 2 * Math.PI * 100; // r=100 → 628
-
-          let current = 0;
-          const interval = setInterval(() => {
-            if (current <= target) {
-              percentText.textContent = current + "%";
-              const offset = circumference - (current / 100) * circumference;
-              progress.style.strokeDashoffset = offset;
-              current++;
-            } else {
-              clearInterval(interval);
-            }
-          }, 10);
-        };
-
-        const observer = new IntersectionObserver(
-          (entries, observer) => {
-            entries.forEach(entry => {
-              if (entry.isIntersecting) {
-                animateCircle(entry.target);
-                observer.unobserve(entry.target);
-              }
-            });
-          },
-          { threshold: 0.5 }
-        );
-
-        circles.forEach(circle => observer.observe(circle));
-      });
-      // ---------------------
-    </script>
-    <!-- aos -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-      AOS.init();
-    </script>
-
-    <script>
-      // Keep the portfolio flow focused on brand/content/video before web work.
-      document.addEventListener("DOMContentLoaded", () => {
-        const projects = document.querySelector("#PROJECTS_wrap");
-        const artwork = document.querySelector("#ARTWORK_wrap");
-        if (!projects || !artwork) return;
-        const cards = [...projects.querySelectorAll(".main_project")];
-        if (cards.length < 3) return;
-
-        const webSection = document.createElement("section");
-        webSection.id = "WEB_wrap";
-        webSection.innerHTML = '<h3>WEB DESIGN</h3>';
-        cards.slice(1).forEach(card => webSection.appendChild(card));
-        artwork.insertAdjacentElement("afterend", webSection);
-
-        const artworkCards = [...artwork.querySelectorAll(".artwork_box > div")];
-        const contentFirst = artworkCards.slice(1).concat(artworkCards[0]);
-        contentFirst.forEach(card => artwork.querySelector(".artwork_box").appendChild(card));
-      });
-    </script>
-
-    <!-- jQuery -->
-    <script src="js/jquery.js"></script>
-    <!--  plugins  -->
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/plugins.js"></script>
-    <script src="js/aos.js"></script>
-    <script src="js/jquery.form.js"></script>
-    <script src="js/jquery.validate.min.js"></script>
-    <script src="js/jquery.easypiechart.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-
+  <script src="./js/script.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true });
+  </script>
 </body>
 
 </html>
