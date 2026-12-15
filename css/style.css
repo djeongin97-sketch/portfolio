@@ -1123,16 +1123,36 @@ nav li {
 
 .insight_next {
     margin-top: 20px;
-    padding: 18px 24px;
+    padding: 22px 28px;
     background: #4B68A7;
     color: #fff;
     border-radius: 8px;
-    font-size: 16px;
-    line-height: 1.6;
 }
 
-.insight_next strong {
-    margin-right: 10px;
+.insight_next .next_title {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    color: #fff;
+    margin: 0 0 4px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, .25);
+}
+
+.insight_next dt {
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+    opacity: .75;
+    margin-top: 14px;
+}
+
+.insight_next dd {
+    margin: 4px 0 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #fff;
 }
 
 /* WEB */
@@ -1320,4 +1340,4 @@ nav li {
 .ai_card .project-meta dt,
 .ai_card .project-meta dd {
     font-size: 14px;
-}
+}
